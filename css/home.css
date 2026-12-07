@@ -238,8 +238,8 @@ button:focus-visible {
   line-height: 1.02;
 }
 .name .mark {
-  background: linear-gradient(transparent 6%, var(--highlight) 6%, var(--highlight) 94%, transparent 94%) no-repeat left center / 100% 100%;
-  padding-right: 24px;
+  background: url("../images/home/marca-texto.svg") no-repeat left 68% / 100% 85%;
+  padding: 0 24px 0 6px;
 }
 .about {
   max-width: 560px;
